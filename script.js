@@ -1,8 +1,7 @@
 function showDocuments(section) {
     let documents = {
         intro: [
-            { name: 'Кіріспе', file: 'files/info2.pdf' },
-            { name: 'Авторлар туралы', file: 'files/info1.pdf' }
+            { name: 'Жалпы мәліметтер', file: 'files/info.pdf' }
         ],
         lek: [
             { name: 'Мазмұны', file: 'files/ml.pdf' },
@@ -57,9 +56,6 @@ function showDocuments(section) {
         glossary: [
             { name: 'Глоссарий', file: 'files/glossary.pdf' }
         ],
-        authors: [
-            { name: 'Авторлар туралы ақпарат', file: 'files/info1.pdf' }
-        ]
     };
 
     // Барлық тізімдерді жасыру
